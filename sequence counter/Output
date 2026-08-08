@@ -1,0 +1,7 @@
+Time=0  | Reset=1 | Q=0000
+Time=10 | Reset=0 | Q=0011
+Time=20 | Reset=0 | Q=0110
+Time=30 | Reset=0 | Q=1001
+Time=40 | Reset=0 | Q=0000
+Time=50 | Reset=0 | Q=0011
+Time=60 | Reset=1 | Q=0000
